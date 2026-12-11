@@ -17,7 +17,7 @@ export default async function Home() {
         <div className="relative mx-auto max-w-7xl px-6 py-24 text-center sm:py-32">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-200 backdrop-blur">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            Catálogo de energía sostenible
+            Catálogo
           </div>
 
           <h1 className="mx-auto mt-6 max-w-3xl text-balance text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">

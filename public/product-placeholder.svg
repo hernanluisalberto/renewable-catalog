@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#f1f5f9"/>
+  <circle cx="200" cy="170" r="56" fill="#fde68a"/>
+  <g stroke="#f59e0b" stroke-width="10" stroke-linecap="round">
+    <path d="M200 84v-24M200 280v-24M114 170H90M310 170h-24M139 109l-17-17M278 248l-17-17M139 231l-17 17M278 92l-17 17"/>
+  </g>
+  <text x="200" y="335" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#64748b">Imagen pronto</text>
+</svg>
