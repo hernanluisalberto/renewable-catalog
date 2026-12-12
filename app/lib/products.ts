@@ -20,7 +20,7 @@ export const PLACEHOLDER_IMAGE = "/product-placeholder.svg";
 // Tag used to refresh the cached products after an admin change (Step 3).
 export const PRODUCTS_TAG = "products";
 
-interface ProductRow {
+export interface ProductRow {
   id: number;
   title: string;
   description: string;
@@ -29,7 +29,7 @@ interface ProductRow {
   image: string | null;
 }
 
-function toProduct(row: ProductRow): Product {
+export function toProduct(row: ProductRow): Product {
   return {
     id: row.id,
     title: row.title,
